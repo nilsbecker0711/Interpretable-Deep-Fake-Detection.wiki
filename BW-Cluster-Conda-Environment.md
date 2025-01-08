@@ -1,6 +1,6 @@
 This page is dedicated to explain which conda environment to use and how to use it.
 
-GENERAL ENVIRONMENT:
+GENERAL ENVIRONMENT:  
 To start the conda environment for our team project do the following steps:
 
 1. <module load devel/miniconda>
@@ -8,7 +8,7 @@ To start the conda environment for our team project do the following steps:
 
 !! This environment might not include all necessary packages for your task. If so please install the required packages, but be careful not to break the environment as is it is also used by other members of the team.
 
-BACKUP ENVIRONMENT:
+BACKUP ENVIRONMENT:  
 TBD
 
 Further commands:
