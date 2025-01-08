@@ -1,0 +1,1 @@
+path to shared workspace: /pfs/work7/workspace/scratch/ma_tischuet-team-project-hws-2024
