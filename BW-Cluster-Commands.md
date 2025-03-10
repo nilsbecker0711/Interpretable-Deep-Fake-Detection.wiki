@@ -13,3 +13,7 @@
 * listing files and folders: `ls`
 * listing all files and folders (including hidden ones): `ls -a`
 * List all files and directories with detailed information (permissions, size, timestamps): `ls -l`
+
+**nice-to-have
+* quick link to workspace: go to the .bashrc folder in your BW Cluster home directory and add the following to the document: '# User specific aliases and functions
+alias wtp="cd /pfs/work7/workspace/scratch/ma_tischuet-team_project_explainable_deepfakes"'. When typing 'wtp' into the command line you will be forwarded to the workspace
