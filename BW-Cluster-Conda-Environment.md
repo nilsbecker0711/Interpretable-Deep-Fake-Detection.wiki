@@ -18,3 +18,6 @@ Further commands:
 
 - `conda info --envs` to see your conda environments
 - `conda list` to see all installed packages of your active environment
+
+Register kernel:
+python -m ipykernel install --user --name=TP_main_new
