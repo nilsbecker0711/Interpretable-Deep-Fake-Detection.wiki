@@ -20,4 +20,4 @@ Further commands:
 - `conda list` to see all installed packages of your active environment
 
 Register kernel:
-'python -m ipykernel install --user --name=TP_main_new'
+`python -m ipykernel install --user --name=TP_main_new`
