@@ -23,5 +23,6 @@ Register kernel:
 `python -m ipykernel install --user --name=TP_main_new`
 
 If having trouble with BW-Cluster preinstalled tensorflow conflicts:
+
 `echo $PYTHONPATH` to see your current python paths
 `unset PYTHONPATH` to remove both but if conda env is active the interpreter will find only your env now
