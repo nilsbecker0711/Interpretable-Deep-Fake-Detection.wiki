@@ -28,3 +28,21 @@ unset PYTHONPATH
 pip install ipykernel ipython jupyter_client notebook
 python -m ipykernel install --user --name TP_kernel --display-name "TP_kernel"
 ```
+
+
+**BW 3.0 env for JupyterHub**
+1. Log in to jupyterhub
+2. open terminal
+3. navigate to home directory
+4. write the commands 
+```
+unset PYTHONPATH
+python -m venv <myEnv>
+source <myEnv>/bin/activate
+cd Interpretable-Deep-Fake-Detection/BWCluster/
+bash install.sh
+pip install ipykernel ipython jupyter_client notebook
+python -m ipykernel install --user --name <myEnv> --display-name "<myEnv> name"
+```
+
+
